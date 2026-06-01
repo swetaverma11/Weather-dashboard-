@@ -1,0 +1,144 @@
+/* *{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial, sans-serif;
+    background:#0f172a;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:100vh;
+}
+
+.container{
+    background:white;
+    padding:30px;
+    border-radius:15px;
+    width:400px;
+    text-align:center;
+    box-shadow:0 10px 30px rgba(0,0,0,0.2);
+}
+
+h1{
+    margin-bottom:20px;
+}
+
+.search-box{
+    display:flex;
+    gap:10px;
+    margin-bottom:20px;
+}
+
+input{
+    flex:1;
+    padding:10px;
+}
+
+button{
+    padding:10px 20px;
+    cursor:pointer;
+}
+
+.weather-card{
+    margin-top:20px;
+}
+
+#temp{
+    font-size:40px;
+    margin:15px 0;
+}
+#dateTime{
+    margin:10px 0;
+    color:#666;
+    font-size:14px;
+}
+
+#forecastContainer{
+    margin-top:20px;
+    display:flex;
+    gap:10px;
+    justify-content:center;
+    flex-wrap:nowrap;
+    overflow-x:auto;
+}
+.forecast-card{
+    background:white;
+    padding:10px;
+    border-radius:10px;
+    width:90px;
+    box-shadow:0 2px 10px rgba(0,0,0,0.1);
+}
+
+.forecast-card img{
+    width:50px;
+} */
+
+
+.container{
+    background:white;
+    padding:30px;
+    border-radius:15px;
+    width: 1500px;
+    max-width:100%;
+    text-align:center;
+    box-shadow:0 10px 30px rgba(175, 41, 41, 0.2);
+}
+
+.forecast-card{
+    background:white;
+    padding:10px;
+    border-radius:10px;
+    width:80px;
+    flex-shrink:0;
+    box-shadow:0 2px 10px rgba(0,0,0,0.1);
+    transition:0.3s;
+    /* align-items: center; */
+}
+#forecastContainer{
+    margin-top:20px;
+    display:flex;
+    gap:10px;
+    flex-wrap:nowrap;
+    overflow-x:auto;
+    justify-content:flex-start;
+    padding-bottom:10px;
+}
+
+#forecastContainer::-webkit-scrollbar{
+    display:none;
+}
+
+.forecast-card:hover{
+    transform:translateY(-5px);
+}
+
+button{
+    padding:10px 20px;
+    cursor:pointer;
+    border:none;
+    border-radius:8px;
+    background:#2563eb;
+    color:white;
+    transition:0.3s;
+}
+
+button:hover{
+    background:#1d4ed8;
+}
+
+input{
+    flex:1;
+    padding:10px;
+    border:1px solid #ddd;
+    border-radius:8px;
+}
+
+
+#weatherIcon{
+    width:100px;
+    margin:10px 0;
+}
+
